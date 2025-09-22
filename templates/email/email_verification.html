@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Verify your email</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background: #f7f7f8; color: #111; }
+      .card { max-width: 520px; margin: 24px auto; background: #fff; border-radius: 12px; padding: 24px; border: 1px solid #eee; }
+      .btn { display: inline-block; background: #2563eb; color: #fff; padding: 10px 16px; border-radius: 8px; text-decoration: none; }
+      .muted { color: #6b7280; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>{{ project_name }} — Confirm your email</h2>
+      <p>Hi{{ ' ' + email if email else '' }},</p>
+      <p>Thanks for signing up! Please confirm your email address by clicking the button below.</p>
+      <p>
+        <a class="btn" href="{{ url }}" target="_blank" rel="noopener">Verify Email</a>
+      </p>
+      <p class="muted">If the button doesn't work, copy and paste this link into your browser:</p>
+      <p class="muted">{{ url }}</p>
+      <p class="muted">If you did not create an account, you can safely ignore this email.</p>
+    </div>
+  </body>
+  </html>
+
